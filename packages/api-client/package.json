@@ -1,0 +1,18 @@
+{
+  "devDependencies": {
+    "@commerceops/config": "workspace:*",
+    "typescript": "5.9.2"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "name": "@commerceops/api-client",
+  "private": true,
+  "scripts": {
+    "lint": "eslint . --max-warnings=0",
+    "test": "echo \"api-client logic tests run in apps/admin (vitest)\"",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}

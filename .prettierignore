@@ -1,0 +1,8 @@
+docs/lighthouse/
+pnpm-lock.yaml
+private/
+todo/
+report/
+.next/
+.turbo/
+coverage/

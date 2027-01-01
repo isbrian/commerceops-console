@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "allowJs": true,
+    "incremental": true,
+    "jsx": "preserve"
+  },
+  "exclude": ["node_modules"],
+  "extends": "@commerceops/config/tsconfig/base.json",
+  "include": ["next-env.d.ts", "src", "e2e", "*.config.*", ".next/types/**/*.ts"]
+}

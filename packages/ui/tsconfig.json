@@ -1,0 +1,4 @@
+{
+  "extends": "@commerceops/config/tsconfig/base.json",
+  "include": ["src", "tailwind-preset.ts"]
+}

@@ -1,0 +1,31 @@
+# Dependencies & build caches
+**/node_modules
+.pnpm-store
+**/.next
+**/.turbo
+**/*.tsbuildinfo
+
+# Git & OS files
+.git
+**/.git
+.gitignore
+**/.DS_Store
+
+# Sensitive, local-only & non-runtime directories
+.env
+.env.*
+**/.env
+**/.env.*
+private
+todo
+report
+docs/lighthouse
+
+# Test & log outputs
+coverage
+**/playwright-report
+**/test-results
+**/*.log
+
+# Temporary scratch
+scripts/.t008-scratch

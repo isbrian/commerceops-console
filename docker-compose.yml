@@ -1,0 +1,18 @@
+services:
+  admin:
+    build:
+      context: .
+      dockerfile: apps/admin/Dockerfile
+    ports:
+      - "${ADMIN_PORT:-3000}:3000"
+    environment:
+      - NODE_ENV=production
+
+  storefront:
+    build:
+      context: .
+      dockerfile: apps/storefront/Dockerfile
+    ports:
+      - "${STOREFRONT_PORT:-3001}:3001"
+    environment:
+      - NODE_ENV=production
